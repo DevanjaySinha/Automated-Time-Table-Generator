@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Timetable Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>📅 Smart Timetable Generator</h1>
+  <div class="card">
+    <h2>Add Teacher</h2>
+    <div class="form-row">
+      <input type="text" id="teacherName" placeholder="Teacher Name">
+      <input type="text" id="subjects" placeholder="Subjects (comma separated)">
+      <button onclick="addTeacher()">Add</button>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Teachers</h2>
+    <div id="teacherList"></div>
+  </div>
+  <div class="card">
+    <h2>Timetable Settings</h2>
+    <div class="form-row">
+      <input type="number" id="days" placeholder="Days">
+      <input type="number" id="periods" placeholder="Periods per day">
+      <button onclick="generateTimetable()">Generate</button>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Generated Timetable</h2>
+    <div id="timetable"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
